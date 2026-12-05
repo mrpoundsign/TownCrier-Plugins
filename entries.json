@@ -1,0 +1,10 @@
+[
+  {
+    "uuid": "com.mrpoundsign.towncrier.sbcompat",
+    "name": "Streamer.bot C# Sidecar",
+    "version": "0.2.1",
+    "platform": "windows/amd64",
+    "url": "https://github.com/mrpoundsign/TownCrier-SBCompat/releases/download/v0.2.1/TownCrier-SBCompat-v0.2.1-windows-amd64.zip",
+    "sha256": "4d9b630191079dfc2588747dec8b24ac7389f86a88c73124169fad569206bd18"
+  }
+]
