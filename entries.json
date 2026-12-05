@@ -30,5 +30,29 @@
     "platform": "linux/amd64",
     "url": "https://github.com/mrpoundsign/TownCrier-SBCompat/releases/download/v0.2.1/TownCrier-SBCompat-v0.2.1-linux-amd64.tar.gz",
     "sha256": "83b6f69fa3061127208610cca305dd1b7a218d8768a1a3370535c5425ff4422c"
+  },
+  {
+    "uuid": "com.github.mrpoundsign.crowddj",
+    "name": "CrowdDJ",
+    "version": "0.3.0",
+    "platform": "windows/amd64",
+    "url": "https://github.com/mrpoundsign/CrowdDJ/releases/download/v0.3.0/CrowdDJ-v0.3.0-windows-amd64.zip",
+    "sha256": "764b9d0ae97c5f8b8987ac36b447d697543058e13920709cc301d2faa273b0f7"
+  },
+  {
+    "uuid": "com.github.mrpoundsign.crowddj",
+    "name": "CrowdDJ",
+    "version": "0.3.0",
+    "platform": "linux/amd64",
+    "url": "https://github.com/mrpoundsign/CrowdDJ/releases/download/v0.3.0/CrowdDJ-v0.3.0-linux-amd64.tar.gz",
+    "sha256": "52c78ca622d24c02ccb9e6de8cffbc9e8cf93db2cd5d15a90c9e6ac2d5d1be68"
+  },
+  {
+    "uuid": "com.github.mrpoundsign.crowddj",
+    "name": "CrowdDJ",
+    "version": "0.3.0",
+    "platform": "darwin/arm64",
+    "url": "https://github.com/mrpoundsign/CrowdDJ/releases/download/v0.3.0/CrowdDJ-v0.3.0-darwin-arm64.tar.gz",
+    "sha256": "38c6c185080ff57770238c3e1bf7901daca0438027ed114de744d323a1a174d7"
   }
 ]
