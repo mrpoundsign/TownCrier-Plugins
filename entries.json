@@ -2,50 +2,50 @@
   {
     "uuid": "com.mrpoundsign.towncrier.sbcompat",
     "name": "Streamer.bot C# Sidecar",
-    "version": "0.2.1",
+    "version": "0.3.0",
     "platform": "windows/amd64",
     "author": "mrpoundsign",
     "description": "Optional .NET 8 Roslyn C# runtime for imported Streamer.bot Execute C# Code and Execute C# Method sub-actions.",
     "icon_url": "https://raw.githubusercontent.com/mrpoundsign/TownCrier-Plugins/main/icons/com.mrpoundsign.towncrier.sbcompat.svg",
     "homepage": "https://github.com/mrpoundsign/TownCrier-SBCompat",
-    "url": "https://github.com/mrpoundsign/TownCrier-SBCompat/releases/download/v0.2.1/TownCrier-SBCompat-v0.2.1-windows-amd64.zip",
-    "sha256": "4d9b630191079dfc2588747dec8b24ac7389f86a88c73124169fad569206bd18"
+    "url": "https://github.com/mrpoundsign/TownCrier-SBCompat/releases/download/v0.3.0/TownCrier-SBCompat-v0.3.0-windows-amd64.zip",
+    "sha256": "8b1406c5463fba5bfe84b889016ef15e5e761b912210be58de93592f3dd1610e"
   },
   {
     "uuid": "com.mrpoundsign.towncrier.sbcompat",
     "name": "Streamer.bot C# Sidecar",
-    "version": "0.2.1",
+    "version": "0.3.0",
     "platform": "darwin/amd64",
     "author": "mrpoundsign",
     "description": "Optional .NET 8 Roslyn C# runtime for imported Streamer.bot Execute C# Code and Execute C# Method sub-actions.",
     "icon_url": "https://raw.githubusercontent.com/mrpoundsign/TownCrier-Plugins/main/icons/com.mrpoundsign.towncrier.sbcompat.svg",
     "homepage": "https://github.com/mrpoundsign/TownCrier-SBCompat",
-    "url": "https://github.com/mrpoundsign/TownCrier-SBCompat/releases/download/v0.2.1/TownCrier-SBCompat-v0.2.1-darwin-amd64.tar.gz",
-    "sha256": "7e61ad9d10540bc2d017ebdc317ca7f01a39346a60b7b78cdd44cd81eeedb7fb"
+    "url": "https://github.com/mrpoundsign/TownCrier-SBCompat/releases/download/v0.3.0/TownCrier-SBCompat-v0.3.0-darwin-amd64.tar.gz",
+    "sha256": "75b22cc46fbb37000dac876087cbc5ffd3feb148e51cc359905620c15d14b498"
   },
   {
     "uuid": "com.mrpoundsign.towncrier.sbcompat",
     "name": "Streamer.bot C# Sidecar",
-    "version": "0.2.1",
+    "version": "0.3.0",
     "platform": "darwin/arm64",
     "author": "mrpoundsign",
     "description": "Optional .NET 8 Roslyn C# runtime for imported Streamer.bot Execute C# Code and Execute C# Method sub-actions.",
     "icon_url": "https://raw.githubusercontent.com/mrpoundsign/TownCrier-Plugins/main/icons/com.mrpoundsign.towncrier.sbcompat.svg",
     "homepage": "https://github.com/mrpoundsign/TownCrier-SBCompat",
-    "url": "https://github.com/mrpoundsign/TownCrier-SBCompat/releases/download/v0.2.1/TownCrier-SBCompat-v0.2.1-darwin-arm64.tar.gz",
-    "sha256": "6eb15864d0fc802b344be7a099fbb887c9433657ccc3892a0f1521cccdec77ed"
+    "url": "https://github.com/mrpoundsign/TownCrier-SBCompat/releases/download/v0.3.0/TownCrier-SBCompat-v0.3.0-darwin-arm64.tar.gz",
+    "sha256": "edc7b94d7934dfdc3688d0bf6ff1eff5bf43b43995e6e56fdec6064341fa1271"
   },
   {
     "uuid": "com.mrpoundsign.towncrier.sbcompat",
     "name": "Streamer.bot C# Sidecar",
-    "version": "0.2.1",
+    "version": "0.3.0",
     "platform": "linux/amd64",
     "author": "mrpoundsign",
     "description": "Optional .NET 8 Roslyn C# runtime for imported Streamer.bot Execute C# Code and Execute C# Method sub-actions.",
     "icon_url": "https://raw.githubusercontent.com/mrpoundsign/TownCrier-Plugins/main/icons/com.mrpoundsign.towncrier.sbcompat.svg",
     "homepage": "https://github.com/mrpoundsign/TownCrier-SBCompat",
-    "url": "https://github.com/mrpoundsign/TownCrier-SBCompat/releases/download/v0.2.1/TownCrier-SBCompat-v0.2.1-linux-amd64.tar.gz",
-    "sha256": "83b6f69fa3061127208610cca305dd1b7a218d8768a1a3370535c5425ff4422c"
+    "url": "https://github.com/mrpoundsign/TownCrier-SBCompat/releases/download/v0.3.0/TownCrier-SBCompat-v0.3.0-linux-amd64.tar.gz",
+    "sha256": "0a5ef6bc4e0854b4fbec1a9645055b1875a66718f8311ad1942f965e1c05af37"
   },
   {
     "uuid": "com.github.mrpoundsign.crowddj",
