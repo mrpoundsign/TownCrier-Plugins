@@ -4,6 +4,10 @@
     "name": "Streamer.bot C# Sidecar",
     "version": "0.2.1",
     "platform": "windows/amd64",
+    "author": "mrpoundsign",
+    "description": "Optional .NET 8 Roslyn C# runtime for imported Streamer.bot Execute C# Code and Execute C# Method sub-actions.",
+    "icon_url": "https://raw.githubusercontent.com/mrpoundsign/TownCrier-Plugins/main/icons/com.mrpoundsign.towncrier.sbcompat.svg",
+    "homepage": "https://github.com/mrpoundsign/TownCrier-SBCompat",
     "url": "https://github.com/mrpoundsign/TownCrier-SBCompat/releases/download/v0.2.1/TownCrier-SBCompat-v0.2.1-windows-amd64.zip",
     "sha256": "4d9b630191079dfc2588747dec8b24ac7389f86a88c73124169fad569206bd18"
   },
@@ -12,6 +16,10 @@
     "name": "Streamer.bot C# Sidecar",
     "version": "0.2.1",
     "platform": "darwin/amd64",
+    "author": "mrpoundsign",
+    "description": "Optional .NET 8 Roslyn C# runtime for imported Streamer.bot Execute C# Code and Execute C# Method sub-actions.",
+    "icon_url": "https://raw.githubusercontent.com/mrpoundsign/TownCrier-Plugins/main/icons/com.mrpoundsign.towncrier.sbcompat.svg",
+    "homepage": "https://github.com/mrpoundsign/TownCrier-SBCompat",
     "url": "https://github.com/mrpoundsign/TownCrier-SBCompat/releases/download/v0.2.1/TownCrier-SBCompat-v0.2.1-darwin-amd64.tar.gz",
     "sha256": "7e61ad9d10540bc2d017ebdc317ca7f01a39346a60b7b78cdd44cd81eeedb7fb"
   },
@@ -20,6 +28,10 @@
     "name": "Streamer.bot C# Sidecar",
     "version": "0.2.1",
     "platform": "darwin/arm64",
+    "author": "mrpoundsign",
+    "description": "Optional .NET 8 Roslyn C# runtime for imported Streamer.bot Execute C# Code and Execute C# Method sub-actions.",
+    "icon_url": "https://raw.githubusercontent.com/mrpoundsign/TownCrier-Plugins/main/icons/com.mrpoundsign.towncrier.sbcompat.svg",
+    "homepage": "https://github.com/mrpoundsign/TownCrier-SBCompat",
     "url": "https://github.com/mrpoundsign/TownCrier-SBCompat/releases/download/v0.2.1/TownCrier-SBCompat-v0.2.1-darwin-arm64.tar.gz",
     "sha256": "6eb15864d0fc802b344be7a099fbb887c9433657ccc3892a0f1521cccdec77ed"
   },
@@ -28,31 +40,47 @@
     "name": "Streamer.bot C# Sidecar",
     "version": "0.2.1",
     "platform": "linux/amd64",
+    "author": "mrpoundsign",
+    "description": "Optional .NET 8 Roslyn C# runtime for imported Streamer.bot Execute C# Code and Execute C# Method sub-actions.",
+    "icon_url": "https://raw.githubusercontent.com/mrpoundsign/TownCrier-Plugins/main/icons/com.mrpoundsign.towncrier.sbcompat.svg",
+    "homepage": "https://github.com/mrpoundsign/TownCrier-SBCompat",
     "url": "https://github.com/mrpoundsign/TownCrier-SBCompat/releases/download/v0.2.1/TownCrier-SBCompat-v0.2.1-linux-amd64.tar.gz",
     "sha256": "83b6f69fa3061127208610cca305dd1b7a218d8768a1a3370535c5425ff4422c"
   },
   {
     "uuid": "com.github.mrpoundsign.crowddj",
     "name": "CrowdDJ",
-    "version": "0.3.0",
+    "version": "0.4.0",
     "platform": "windows/amd64",
-    "url": "https://github.com/mrpoundsign/CrowdDJ/releases/download/v0.3.0/CrowdDJ-v0.3.0-windows-amd64.zip",
-    "sha256": "764b9d0ae97c5f8b8987ac36b447d697543058e13920709cc301d2faa273b0f7"
+    "author": "mrpoundsign",
+    "description": "Stream song requests, backup playlists, YouTube Music playback, TTS audio ducking, and OBS Now Playing overlay.",
+    "icon_url": "https://raw.githubusercontent.com/mrpoundsign/TownCrier-Plugins/main/icons/com.github.mrpoundsign.crowddj.png",
+    "homepage": "https://github.com/mrpoundsign/CrowdDJ",
+    "url": "https://github.com/mrpoundsign/CrowdDJ/releases/download/v0.4.0/CrowdDJ-v0.4.0-windows-amd64.zip",
+    "sha256": "f32bb815cf5055804b63a5202b2245ca9806997987818c2d7b1b889ea5ee8e60"
   },
   {
     "uuid": "com.github.mrpoundsign.crowddj",
     "name": "CrowdDJ",
-    "version": "0.3.0",
+    "version": "0.4.0",
     "platform": "linux/amd64",
-    "url": "https://github.com/mrpoundsign/CrowdDJ/releases/download/v0.3.0/CrowdDJ-v0.3.0-linux-amd64.tar.gz",
-    "sha256": "52c78ca622d24c02ccb9e6de8cffbc9e8cf93db2cd5d15a90c9e6ac2d5d1be68"
+    "author": "mrpoundsign",
+    "description": "Stream song requests, backup playlists, YouTube Music playback, TTS audio ducking, and OBS Now Playing overlay.",
+    "icon_url": "https://raw.githubusercontent.com/mrpoundsign/TownCrier-Plugins/main/icons/com.github.mrpoundsign.crowddj.png",
+    "homepage": "https://github.com/mrpoundsign/CrowdDJ",
+    "url": "https://github.com/mrpoundsign/CrowdDJ/releases/download/v0.4.0/CrowdDJ-v0.4.0-linux-amd64.tar.gz",
+    "sha256": "1140d4ebd73cfadf2a6106dad1c95f34ba4ab0ec247854225a8ea4bc1940c3ef"
   },
   {
     "uuid": "com.github.mrpoundsign.crowddj",
     "name": "CrowdDJ",
-    "version": "0.3.0",
+    "version": "0.4.0",
     "platform": "darwin/arm64",
-    "url": "https://github.com/mrpoundsign/CrowdDJ/releases/download/v0.3.0/CrowdDJ-v0.3.0-darwin-arm64.tar.gz",
-    "sha256": "38c6c185080ff57770238c3e1bf7901daca0438027ed114de744d323a1a174d7"
+    "author": "mrpoundsign",
+    "description": "Stream song requests, backup playlists, YouTube Music playback, TTS audio ducking, and OBS Now Playing overlay.",
+    "icon_url": "https://raw.githubusercontent.com/mrpoundsign/TownCrier-Plugins/main/icons/com.github.mrpoundsign.crowddj.png",
+    "homepage": "https://github.com/mrpoundsign/CrowdDJ",
+    "url": "https://github.com/mrpoundsign/CrowdDJ/releases/download/v0.4.0/CrowdDJ-v0.4.0-darwin-arm64.tar.gz",
+    "sha256": "857e54e6eb07219a748dea1817095447f738f20c49ce455884feb2e39ccc63a1"
   }
 ]
