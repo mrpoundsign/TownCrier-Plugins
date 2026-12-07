@@ -50,37 +50,37 @@
   {
     "uuid": "com.github.mrpoundsign.crowddj",
     "name": "CrowdDJ",
-    "version": "0.4.0",
+    "version": "0.4.1",
     "platform": "windows/amd64",
     "author": "mrpoundsign",
     "description": "Stream song requests, backup playlists, YouTube Music playback, TTS audio ducking, and OBS Now Playing overlay.",
     "icon_url": "https://raw.githubusercontent.com/mrpoundsign/TownCrier-Plugins/main/icons/com.github.mrpoundsign.crowddj.png",
     "homepage": "https://github.com/mrpoundsign/CrowdDJ",
-    "url": "https://github.com/mrpoundsign/CrowdDJ/releases/download/v0.4.0/CrowdDJ-v0.4.0-windows-amd64.zip",
-    "sha256": "f32bb815cf5055804b63a5202b2245ca9806997987818c2d7b1b889ea5ee8e60"
+    "url": "https://github.com/mrpoundsign/CrowdDJ/releases/download/v0.4.1/CrowdDJ-v0.4.1-windows-amd64.zip",
+    "sha256": "9889e4f7179ea2620311f92d2ff5d005236412ea5c128854a44c9d3208205a51"
   },
   {
     "uuid": "com.github.mrpoundsign.crowddj",
     "name": "CrowdDJ",
-    "version": "0.4.0",
+    "version": "0.4.1",
     "platform": "linux/amd64",
     "author": "mrpoundsign",
     "description": "Stream song requests, backup playlists, YouTube Music playback, TTS audio ducking, and OBS Now Playing overlay.",
     "icon_url": "https://raw.githubusercontent.com/mrpoundsign/TownCrier-Plugins/main/icons/com.github.mrpoundsign.crowddj.png",
     "homepage": "https://github.com/mrpoundsign/CrowdDJ",
-    "url": "https://github.com/mrpoundsign/CrowdDJ/releases/download/v0.4.0/CrowdDJ-v0.4.0-linux-amd64.tar.gz",
-    "sha256": "1140d4ebd73cfadf2a6106dad1c95f34ba4ab0ec247854225a8ea4bc1940c3ef"
+    "url": "https://github.com/mrpoundsign/CrowdDJ/releases/download/v0.4.1/CrowdDJ-v0.4.1-linux-amd64.tar.gz",
+    "sha256": "a00015ef146f509525196f2c232bd0b826b7208d305ed597004a01c0b570dfda"
   },
   {
     "uuid": "com.github.mrpoundsign.crowddj",
     "name": "CrowdDJ",
-    "version": "0.4.0",
+    "version": "0.4.1",
     "platform": "darwin/arm64",
     "author": "mrpoundsign",
     "description": "Stream song requests, backup playlists, YouTube Music playback, TTS audio ducking, and OBS Now Playing overlay.",
     "icon_url": "https://raw.githubusercontent.com/mrpoundsign/TownCrier-Plugins/main/icons/com.github.mrpoundsign.crowddj.png",
     "homepage": "https://github.com/mrpoundsign/CrowdDJ",
-    "url": "https://github.com/mrpoundsign/CrowdDJ/releases/download/v0.4.0/CrowdDJ-v0.4.0-darwin-arm64.tar.gz",
-    "sha256": "857e54e6eb07219a748dea1817095447f738f20c49ce455884feb2e39ccc63a1"
+    "url": "https://github.com/mrpoundsign/CrowdDJ/releases/download/v0.4.1/CrowdDJ-v0.4.1-darwin-arm64.tar.gz",
+    "sha256": "a25eb47f4f517410ed798a5b0817339da424100be4787f405782fb30af7c3e75"
   }
 ]
