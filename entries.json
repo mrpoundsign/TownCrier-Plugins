@@ -82,5 +82,17 @@
     "homepage": "https://github.com/mrpoundsign/CrowdDJ",
     "url": "https://github.com/mrpoundsign/CrowdDJ/releases/download/v0.4.1/CrowdDJ-v0.4.1-darwin-arm64.tar.gz",
     "sha256": "a25eb47f4f517410ed798a5b0817339da424100be4787f405782fb30af7c3e75"
+  },
+  {
+    "uuid": "com.github.mrpoundsign.wordcloud",
+    "name": "Chat Word Cloud",
+    "version": "0.1.0",
+    "platform": "wasm",
+    "author": "mrpoundsign",
+    "description": "Live fading SVG chat word cloud OBS overlay, live preview, and paginated historical log search.",
+    "icon_url": "https://raw.githubusercontent.com/mrpoundsign/TownCrier-Plugins/main/icons/com.github.mrpoundsign.wordcloud.svg",
+    "homepage": "https://github.com/mrpoundsign/TownCrier-WordCloud",
+    "url": "https://github.com/mrpoundsign/TownCrier-WordCloud/releases/download/v0.1.0/towncrier-wordcloud.wasm",
+    "sha256": "c0c23c00e7dd9312edf0b780540c1ce38ecb5d09b82380b4363cb587a38aae0a"
   }
 ]
