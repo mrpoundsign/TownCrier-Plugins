@@ -86,13 +86,13 @@
   {
     "uuid": "com.github.mrpoundsign.wordcloud",
     "name": "Chat Word Cloud",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "platform": "wasm",
     "author": "mrpoundsign",
-    "description": "Live fading SVG chat word cloud OBS overlay, live preview, and paginated historical log search.",
+    "description": "Live chat & Voice (STT) SVG word cloud OBS overlay, live preview, active-session reload seeding, and paginated historical log search.",
     "icon_url": "https://raw.githubusercontent.com/mrpoundsign/TownCrier-Plugins/main/icons/com.github.mrpoundsign.wordcloud.svg",
     "homepage": "https://github.com/mrpoundsign/TownCrier-WordCloud",
-    "url": "https://github.com/mrpoundsign/TownCrier-WordCloud/releases/download/v0.1.0/towncrier-wordcloud.wasm",
-    "sha256": "c0c23c00e7dd9312edf0b780540c1ce38ecb5d09b82380b4363cb587a38aae0a"
+    "url": "https://github.com/mrpoundsign/TownCrier-WordCloud/releases/download/v0.2.0/towncrier-wordcloud.wasm",
+    "sha256": "c953b6157be4c94cfb22e9679664a4d1c24dd8e4f268dbef742749159b3c17b0"
   }
 ]
