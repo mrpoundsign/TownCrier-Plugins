@@ -94,5 +94,17 @@
     "homepage": "https://github.com/mrpoundsign/TownCrier-WordCloud",
     "url": "https://github.com/mrpoundsign/TownCrier-WordCloud/releases/download/v0.3.0/towncrier-wordcloud.wasm",
     "sha256": "a99ad99488f764d1ed90302fbdb7654a64fd3b4af1dbc0f424e01ba05b7637db"
+  },
+  {
+    "uuid": "com.github.mrpoundsign.towncrier.goxlr",
+    "name": "GoXLR Utility",
+    "version": "0.2.0",
+    "platform": "wasm",
+    "author": "mrpoundsign",
+    "description": "Control GoXLR and GoXLR Mini mixers over real-time goxlr-utility WebSockets: faders, mutes, routing, Voice FX, profiles, sampler, triggers, and TTS ducking.",
+    "icon_url": "https://raw.githubusercontent.com/mrpoundsign/TownCrier-Plugins/main/icons/com.github.mrpoundsign.towncrier.goxlr.svg",
+    "homepage": "https://github.com/mrpoundsign/TownCrier-GoXLR",
+    "url": "https://github.com/mrpoundsign/TownCrier-GoXLR/releases/download/v0.2.0/towncrier-goxlr.wasm",
+    "sha256": "0280b737ae89ed7d2ff7c7bf9e8d5559575c9c3293a251c4e7052f26a65e5b9c"
   }
 ]
