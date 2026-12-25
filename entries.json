@@ -110,13 +110,13 @@
   {
     "uuid": "com.github.mrpoundsign.streamjar",
     "name": "Stream Jar",
-    "version": "0.3.0",
+    "version": "0.3.1",
     "platform": "wasm",
     "author": "mrpoundsign",
     "description": "Multi-platform 2D physics tip jar OBS overlay with 8 glass vessels, custom SVG/PNG cups, built-in & custom 3×3 gem skins, platform sub/follow icons, Twitch bits, Kick coins, live TikTok/YouTube gift artwork, splash physics, optional fizzy heart bubbles, and Redrop Session.",
     "icon_url": "https://raw.githubusercontent.com/mrpoundsign/TownCrier-Plugins/main/icons/com.github.mrpoundsign.streamjar.svg",
     "homepage": "https://github.com/mrpoundsign/TownCrier-StreamJar",
-    "url": "https://github.com/mrpoundsign/TownCrier-StreamJar/releases/download/v0.3.0/towncrier-streamjar.wasm",
-    "sha256": "1715ad03a3aefa82b0d975313c23c2db226a85dd8216258c69f4eb90088f49ba"
+    "url": "https://github.com/mrpoundsign/TownCrier-StreamJar/releases/download/v0.3.1/towncrier-streamjar.wasm",
+    "sha256": "565df092eb3975d946910214f0b1b779f190d042a1da04b29cdeb59083415d56"
   }
 ]
